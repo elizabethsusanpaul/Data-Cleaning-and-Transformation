@@ -1,1 +1,7 @@
 # Data-Cleaning-and-Transformation
+Handling Missing Values
+Correcting Inconsistent Data
+Removing Duplicates
+Splitting and Merging Data
+Number Formatting
+Conditional Formatting
